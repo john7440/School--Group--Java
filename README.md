@@ -1,55 +1,31 @@
-# 📚 Application de Gestion Scolaire en Java
+# Gestion scolaire en Java
 
-Cette application est le fruit d'une collaboration avec Rafael Da Silva, Rémi Campistron, Rafaël Ducasse et Théo Sarhane. Elle permet de gérer les enseignants et les cours au sein d’un établissement scolaire.  
-Elle propose des fonctionnalités adaptées à trois profils : **Directeur**, **Élève**, et **Enseignant**.
+Projet de groupe de programmation orientée objet. Il modélise les élèves, les enseignants, les cours et les adresses, puis illustre leur gestion dans un scénario lancé en console.
 
----
+## Fonctionnalités démontrées
 
-## 👨‍💼 Pour le Directeur
+- Enregistrer des demandes d’inscription et les valider individuellement ou en bloc.
+- Ajouter ou retirer des enseignants et des cours, puis affecter des enseignants aux cours.
+- Inscrire des élèves à un cours, les retirer d’un cours ou les retirer de l’école.
+- Afficher les élèves, les cours et les cours d’un enseignant.
 
-### Gestion des élèves
-- ➕ Ajouter un élève à la liste des élèves  
-- 📋 Afficher la liste des élèves  
-- 🔍 Consulter le détail d’un élève : identité, âge, adresse  
-- ✏️ Modifier un élève : mettre à jour ses informations (nom, prénom, âge, adresse, etc.)  
-- 🗑️ Supprimer un élève de la liste  
-- ✅ Valider l’inscription d’un élève
+La classe [`Main`](src/fr/fms/school/Main.java) exécute un scénario prédéfini. Il n’y a ni menu interactif ni persistance : les données restent en mémoire pendant l’exécution.
 
-### Gestion des enseignants
-- 📋 Afficher la liste des enseignants : prénom, nom, âge, date d’arrivée, adresse  
-- 🔍 Consulter le détail d’un enseignant : identité, adresse, date d’arrivée, liste des cours  
-- ➕ Ajouter un enseignant : saisir prénom, nom, âge, adresse, date d’arrivée  
-- ✏️ Modifier un enseignant : mettre à jour ses informations  
-- 🗑️ Supprimer un enseignant  
+## Installation et utilisation
 
-### Gestion des cours
-- 📋 Afficher la liste des cours : dénomination, date de début, date de fin, enseignant responsable  
-- 🔍 Consulter le détail d’un cours : dénomination, dates, enseignant, liste des élèves inscrits  
-- ➕ Ajouter un cours : dénomination, date de début, date de fin, enseignant assigné  
-- ✏️ Modifier un cours : mettre à jour la dénomination, les dates, l’enseignant assigné  
-- 🗑️ Supprimer un cours  
-- 🏠 Afficher les adresses  
+Avec un JDK installé :
 
----
+```bash
+git clone https://github.com/john7440/School--Group--Java.git
+cd School--Group--Java
+javac -encoding UTF-8 -d out src/fr/fms/school/*.java
+java -cp out fr.fms.school.Main
+```
 
-## 🎓 Pour l’Élève
+## Documentation
 
-- 📝 Faire une demande d’inscription : saisir prénom, nom, âge, adresse  
-  - La demande est enregistrée comme **« en attente »**  
-  - Le directeur valide ou refuse la demande  
-- 📋 Consulter la liste des cours proposés : dénomination, dates, enseignant responsable  
+- [Spécifications de l’exercice](doc/specs.md)
+- [Diagramme de classes](doc/DiagramClass.puml)
+- [Diagramme de cas d’utilisation](doc/DiagramUseCase.puml)
 
----
-
-## 👨‍🏫 Pour l’Enseignant
-
-- 📋 Afficher les élèves d’un cours : dénomination, dates de début et de fin  
-- 📋 Consulter la liste des cours auxquels il est assigné : dénomination, dates de début et de fin  
-
----
-
-## 🚀 Installation & Utilisation
-
-1. Clonez le projet :  
-   ```bash
-   git clone https://github.com/mon-organisation/gestion-scolaire.git
+Projet réalisé avec Rafael Da Silva, Rémi Campistron, Rafaël Ducasse et Théo Sarhane.
